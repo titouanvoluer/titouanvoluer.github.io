@@ -1,12 +1,197 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Titouan</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Titouan Voluer</title>
+<meta name="description" content="Titouan Voluer, étudiant en économie, TSE, filière D2. Candidature au magistère Sciences de Gestion de Dauphine-PSL.">
+<meta name="robots" content="noindex">
+<link rel="preload" href="vendor/unbounded-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Titouan</h1>
-  <p>Étudiant en prépa ENS D2 et en licence d'économie à TSE.</p>
+<a class="skip" href="#moi">Aller au contenu</a>
+
+<header class="top">
+  <nav aria-label="Navigation principale">
+    <button class="pill" id="menu-btn" aria-expanded="false" aria-controls="menu">Menu</button>
+    <a class="pill" href="#contact">Me contacter</a>
+    <ul id="menu" hidden>
+      <li><a href="#moi">Qui je suis</a></li>
+      <li><a href="#parcours">Parcours</a></li>
+      <li><a href="#esport">Esport</a></li>
+      <li><a href="#competences">Compétences</a></li>
+      <li><a href="#activites">Activités</a></li>
+      <li><a href="#projet">Projet</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="accueil">
+  <canvas id="portrait" width="1200" height="1200" role="img" aria-label="Portrait de Titouan Voluer"></canvas>
+  <div class="hero-left">
+    <p class="role" data-decode>Étudiant en économie,</p>
+    <p class="role" data-decode>TSE, filière D2</p>
+  </div>
+  <div class="hero-right">
+    <img src="assets/dauphine-psl.svg" alt="Université Paris Dauphine - PSL" width="270" height="60">
+    <p>Candidature au magistère<br>Sciences de Gestion</p>
+  </div>
+  <h1>Titouan Voluer</h1>
+</section>
+
+<section class="moi" id="moi">
+  <h2 class="sr">Qui je suis</h2>
+  <p id="bio">J’aime entreprendre, réunir une équipe et la faire avancer. Un peu geek sur les bords, je suis toujours curieux des dernières nouveautés : IA, design, réseaux sociaux. Je teste, je compare, je cherche à comprendre. Et quand je lâche l’écran, je pars courir sur les sentiers, en pleine nature.</p>
+</section>
+
+<section class="parcours" id="parcours">
+  <h2>Parcours</h2>
+  <div class="track">
+    <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+      <g class="ghost"><path d="M50 0V22C50 34 25 30 25 42V60C25 72 50 68 50 80V100"/><path d="M50 22C50 34 75 30 75 42V60C75 72 50 68 50 80"/></g>
+      <clipPath id="cut"><rect id="cut-r" width="100" height="100"/></clipPath>
+      <g class="draw" clip-path="url(#cut)"><path d="M50 0V22C50 34 25 30 25 42V60C25 72 50 68 50 80V100"/><path d="M50 22C50 34 75 30 75 42V60C75 72 50 68 50 80"/></g>
+    </svg>
+    <article class="step one">
+      <h3>Baccalauréat général</h3>
+      <p class="big">15,38</p>
+      <p>Mention Bien. Spécialités SES et Mathématiques, avec Sciences de l’ingénieur en première.</p>
+    </article>
+    <p class="same">En même temps</p>
+    <article class="step left">
+      <h3>Prépa ENS D2</h3>
+      <p class="where">Lycée Ozenne, Toulouse</p>
+      <p>Classe préparatoire économie et gestion. Je suis en 2<sup>e</sup> année.</p>
+    </article>
+    <article class="step right">
+      <h3>Licence d’économie</h3>
+      <p class="where">Toulouse School of Economics</p>
+      <p>Le parcours universitaire suivi en parallèle de la prépa.</p>
+    </article>
+    <article class="step goal">
+      <h3>Magistère Sciences de Gestion</h3>
+      <p class="where">Dauphine-PSL</p>
+      <p>La suite que je vise.</p>
+    </article>
+  </div>
+</section>
+
+<section class="esport" id="esport">
+  <div class="stage">
+    <div class="esport-head">
+      <h2>General manager en esport</h2>
+      <p>Pendant le lycée, j’ai construit et dirigé des équipes compétitives, à distance. Mon travail : partir de zéro, trouver les bonnes personnes et les faire jouer ensemble.</p>
+    </div>
+    <div class="map" aria-hidden="true">
+      <svg viewBox="0 0 600 600"><g class="ring"></g><text class="num" x="300" y="285">6</text><text class="cap" x="300" y="392">missions</text></svg>
+    </div>
+    <ol class="missions">
+      <li><h3>Scouting</h3><p>Recruter joueurs et coach selon des critères clairs : langues, expérience.</p></li>
+      <li><h3>Statistiques</h3><p>Gérer une base de données pour recruter et progresser.</p></li>
+      <li><h3>Gestion d’équipe</h3><p>Donner un rôle clair à chacun.</p></li>
+      <li><h3>Emploi du temps</h3><p>Planifier entraînements et matchs.</p></li>
+      <li><h3>Gestion de crise</h3><p>Décider vite quand le collectif se tend ou lors d’un départ.</p></li>
+      <li><h3>Vendre un roster</h3><p>Convaincre une structure de financer l’équipe, puis négocier et gérer les contrats.</p></li>
+    </ol>
+  </div>
+  <div class="teams">
+    <article><img src="assets/f9-eicar.svg" alt="" width="150" height="126"><div><h3>F9 Eicar</h3><p class="time">Avril 2024 à mai 2025</p><p>Responsable de projet pendant un an et deux mois, jusqu’à la victoire au CyberDash.</p></div></article>
+    <article><img src="assets/nuxeria.svg" alt="" width="150" height="148"><div><h3>Nuxeria</h3><p class="time">Janvier à avril 2024</p><p>Ma première équipe : planning, sélection, répartition des rôles et prise de décision.</p></div></article>
+  </div>
+  <figure class="win">
+    <div class="shot"><img src="assets/cyberdash.webp" width="1913" height="748" alt="L’équipe F9 Eicar sur scène avec un chèque de 8 000 euros au Project CyberDash"><canvas aria-hidden="true"></canvas></div>
+    <figcaption><p class="prize">8 000 €</p><div><h3>Vainqueurs du Project CyberDash</h3><p>29 mars 2025, avec F9 Eicar. Ma plus grande victoire en tant que manager.</p></div></figcaption>
+  </figure>
+  <div class="choice">
+    <div>
+      <h2>Cinq stars ne font pas une équipe</h2>
+      <p>On peut réunir les cinq meilleurs joueurs : sans synergie, ça ne marchera pas.</p>
+      <p>Recruter un joueur plutôt qu’un autre, c’est prendre une décision. Elle n’est jamais parfaite, mais il faut la prendre. Je regarde ses performances, sa communication, l’environnement et les affinités dans l’équipe, pour créer de vraies synergies.</p>
+    </div>
+    <svg viewBox="0 0 600 600" role="img" aria-label="Performance, communication, environnement et affinités se rejoignent pour créer la synergie">
+      <g class="crit"><circle cx="215" cy="215" r="190"/><text x="165" y="150">Performance</text></g>
+      <g class="crit"><circle cx="385" cy="215" r="190"/><text x="435" y="150">Communication</text></g>
+      <g class="crit"><circle cx="215" cy="385" r="190"/><text x="165" y="458">Environnement</text></g>
+      <g class="crit"><circle cx="385" cy="385" r="190"/><text x="435" y="458">Affinités</text></g>
+      <g class="syn"><circle cx="300" cy="300" r="82"/><text x="300" y="307">Synergie</text></g>
+    </svg>
+  </div>
+  <div class="ambition">
+    <div class="me"><div aria-hidden="true"><b>Manager manager</b><b>Manager manager</b><b>Manager manager</b><b>Manager manager</b><b>Manager manager</b><b>Manager manager</b><b>Manager manager</b><b>Manager manager</b></div><img src="assets/manager-cut.webp" alt="Titouan Voluer, bras croisés"></div>
+    <div>
+      <h2>Mon ambition</h2>
+      <p class="aim">Passer du manager de terrain au manager complet.</p>
+      <p>En esport, j’ai appris à gérer en faisant. Avec le magistère Sciences de Gestion, je veux acquérir la méthode qui me manque, pour construire des projets solides dans le jeu vidéo et la création de contenu.</p>
+      <a class="mag" href="#projet">Mon projet</a>
+    </div>
+  </div>
+</section>
+
+<section class="competences" id="competences">
+  <div class="stage">
+    <div class="scene" aria-hidden="true"><div class="cube">
+      <div>Économie</div><div>Maths</div><div>Gestion</div><div>Équipe</div><div>IA</div><div>Jeu vidéo</div>
+    </div></div>
+    <div class="skills">
+      <h2>Compétences</h2>
+      <dl>
+        <dt>Analyser</dt><dd>Une connaissance poussée des secteurs du jeu vidéo et de la création de contenu, appuyée par l’économie, les mathématiques et les statistiques de la prépa.</dd>
+        <dt>Organiser</dt><dd>Planning, recrutement, répartition des rôles, suivi d’une équipe à distance.</dd>
+        <dt>Décider</dt><dd>Arbitrer en situation de crise, avec des profils très différents autour de la table.</dd>
+        <dt>Explorer</dt><dd>Outils d’IA, design et réseaux sociaux : une veille que je fais par goût.</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="activites" id="activites">
+  <div class="trail">
+    <div class="trail-text"><h2>Trail</h2><p>Né en Catalogne, et dans le trail. Gérer son effort, accepter la pente, continuer.</p>
+      <p class="race"><span><strong data-to="25" data-unit="km">25 km</strong>de course</span><span><strong data-to="1500" data-unit="m">1 500 m</strong>de dénivelé</span></p>
+      <p>Trail des Pérics, dans les Pyrénées. Ma plus longue course.</p></div>
+    <svg viewBox="0 0 1200 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <path class="m m1" d="M0,262C13 256 45 230 70 228C95 226 104 254 130 250C156 246 177 208 205 205C233 202 247 240 275 236C303 232 322 189 350 186C378 183 392 227 420 222C449 217 472 163 500 160C529 157 543 204 570 206C597 208 612 170 640 172C668 174 685 224 715 214C745 204 772 131 800 120C828 109 835 169 860 158C885 147 903 69 930 64C957 59 973 127 1000 132C1027 137 1043 89 1070 92C1097 95 1115 145 1140 150C1165 155 1189 124 1200 118V640H0Z"/>
+      <path class="m m2" d="M0,318C15 312 52 285 80 284C109 283 120 317 150 312C180 307 210 261 240 258C270 255 282 298 310 296C339 294 360 247 390 246C420 245 441 293 470 290C499 287 517 235 545 232C574 229 592 275 620 274C648 273 662 227 690 226C719 225 740 276 770 270C800 264 822 202 850 196C879 190 892 243 920 238C949 233 970 172 1000 170C1030 168 1052 222 1080 226C1109 230 1127 192 1150 190C1173 188 1191 209 1200 214V640H0Z"/>
+      <path class="m m3" d="M0,372C17 364 59 334 90 332C121 330 135 367 165 364C195 361 219 318 250 316C281 314 300 354 330 352C360 350 380 307 410 306C440 305 462 347 490 346C519 345 532 302 560 300C589 298 608 338 640 336C672 334 698 289 730 288C762 287 780 334 810 330C840 326 860 269 890 266C920 263 938 315 970 312C1002 309 1030 254 1060 250C1090 246 1103 290 1130 292C1157 294 1187 268 1200 262V640H0Z"/>
+      <path class="m m4" d="M0,430C15 425 50 403 80 402C110 401 128 429 160 424C192 419 218 379 250 376C282 373 298 411 330 408C362 405 388 364 420 362C452 360 470 398 500 396C530 394 550 352 580 350C610 348 628 386 660 384C692 382 718 339 750 338C782 337 798 380 830 378C862 376 888 328 920 326C952 324 968 369 1000 368C1032 367 1052 323 1090 320C1128 317 1179 344 1200 350V640H0Z"/>
+      <g class="flag" transform="translate(660 344)"><path class="pole" d="M0 4V-112"/><path class="or"/><path class="sang"/><path class="sang"/><path class="sang"/><path class="sang"/></g>
+      <path class="m5" d="M0,486C15 481 52 464 80 462C109 460 122 483 150 478C179 473 202 440 230 436C259 432 272 462 300 458C329 454 353 420 380 416C407 412 413 441 440 438C467 435 494 403 520 398C546 393 548 424 575 414C602 404 630 347 660 344C690 341 708 391 735 398C762 405 774 376 800 380C826 384 842 418 870 420C899 422 920 387 950 388C980 389 1000 423 1030 424C1060 425 1078 396 1110 394C1142 392 1183 409 1200 412V640H0Z"/>
+      <path class="way" d="M0,486C15 481 52 464 80 462C109 460 122 483 150 478C179 473 202 440 230 436C259 432 272 462 300 458C329 454 353 420 380 416C407 412 413 441 440 438C467 435 494 403 520 398C546 393 548 424 575 414C602 404 630 347 660 344C690 341 708 391 735 398C762 405 774 376 800 380C826 384 842 418 870 420C899 422 920 387 950 388C980 389 1000 423 1030 424C1060 425 1078 396 1110 394C1142 392 1183 409 1200 412"/>
+      <circle class="runner" r="10" cx="300" cy="458"/>
+    </svg>
+  </div>
+  <div class="chess">
+    <div class="board" role="img" aria-label="Échiquier : position finale du mat du berger, la dame blanche en f7 protégée par le fou en c4"></div>
+    <div class="chess-text"><h2>Échecs</h2><p class="elo"><strong>1 400</strong> Elo</p></div>
+  </div>
+</section>
+
+<section class="projet" id="projet">
+  <h2>J’ai géré des équipes. Je veux apprendre à gérer une entreprise.</h2>
+  <p class="lead">Le magistère Sciences de Gestion est la suite logique : mettre une méthode sur ce que l’esport m’a appris en pratique.</p>
+  <div class="why">
+    <article><h3>Le terrain</h3><p>Deux années en apprentissage, pour continuer à apprendre en faisant.</p></article>
+    <article><h3>La vision d’ensemble</h3><p>Un parcours généraliste en trois ans, de la L3 au M2, dans la continuité de la D2.</p></article>
+    <article><h3>L’ouverture</h3><p>Une année tournée vers l’international, avec des cours en anglais.</p></article>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2>On en parle ?</h2>
+  <div class="links">
+    <a class="mag" href="mailto:titouan.voluer@gmail.com">titouan.voluer@gmail.com</a>
+    <a class="mag" href="https://www.linkedin.com/in/titouan-voluer-0473973a1/" target="_blank" rel="noopener">LinkedIn</a>
+  </div>
+  <footer><span>Titouan Voluer, Toulouse</span><span>Site personnel de candidature, sans lien officiel avec Dauphine-PSL</span></footer>
+</section>
+</main>
+
+<script src="assets/portrait.js"></script>
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="main.js"></script>
 </body>
 </html>
